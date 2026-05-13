@@ -16,6 +16,7 @@ const col = Math.floor(board.clientWidth/blockwidth);
 
 let intervalId = null;
 let timerintervalid = null;
+let currentSpeed = 300;
 let food = {x:Math.floor(Math.random()*row),y:Math.floor(Math.random()*col)};
 let blocks = [];
 
@@ -96,8 +97,12 @@ function render()
         {
             Highscore = Score
             localStorage.setItem('highscore',Highscore.toString());
-            HighScoreElement.innrerText = Highscore;
+            HighScoreElement.innerText = Highscore;
+        }
 
+        // Increase speed every 50 points
+        if(Score % 50 === 0) {
+            increaseSpeed();
         }
     }
     snake.unshift(head);
@@ -119,7 +124,7 @@ startbutton.addEventListener("click", ()=>{
     modal.style.display = 'none';
     intervalId = setInterval(() =>{
         render()
-    },300)
+    }, currentSpeed)
     timerintervalid = setInterval(()=>{
         let [minutes,seconds] = Time.split(":").map(Number);
         if(seconds == 59)
@@ -159,10 +164,21 @@ function restartGame()
     direction = "right";
 
     food = {x:Math.floor(Math.random()*row),y:Math.floor(Math.random()*col)};
+    currentSpeed = 300;
     intervalId = setInterval(() =>{
         render()
-    },300);
+    }, currentSpeed);
 
+}
+
+function increaseSpeed() {
+    if (currentSpeed > 100) {
+        currentSpeed -= 20;
+        clearInterval(intervalId);
+        intervalId = setInterval(() => {
+            render();
+        }, currentSpeed);
+    }
 }
 
 addEventListener("keydown",(e)=>{

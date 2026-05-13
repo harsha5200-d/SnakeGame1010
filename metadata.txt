@@ -1,0 +1,7 @@
+GitHub Repository Metadata:
+
+Description:
+A sleek, modern Cyberpunk-themed Snake Game built with Vanilla JavaScript, HTML5, and CSS3. Features progressive difficulty, glassmorphism UI, and high-score tracking.
+
+Topics:
+javascript, game, snake-game, css3, html5, cyberpunk, neon, web-game, vanilla-js, frontend, glassmorphism
