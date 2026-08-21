@@ -193,4 +193,49 @@ section {
 
 .game-over {
     display: none;
+}
+
+#intro-screen {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    z-index: 200;
+}
+
+.movie-title {
+    font-size: 5rem;
+    font-weight: 800;
+    letter-spacing: 20px;
+    color: var(--primary-neon);
+    text-transform: uppercase;
+    text-shadow: 0 0 10px var(--primary-neon), 0 0 30px var(--primary-neon);
+    animation: cinematicIntro 3.5s ease-in-out forwards;
+}
+
+@keyframes cinematicIntro {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+        letter-spacing: 0px;
+        filter: blur(10px);
+    }
+    40% {
+        transform: scale(1);
+        opacity: 1;
+        letter-spacing: 20px;
+        filter: blur(0px);
+    }
+    80% {
+        transform: scale(1.1);
+        opacity: 1;
+        filter: blur(0px);
+    }
+    100% {
+        transform: scale(3);
+        opacity: 0;
+        filter: blur(20px);
+    }
 }

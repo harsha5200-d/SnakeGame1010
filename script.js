@@ -8,6 +8,14 @@ const HighScoreElement = document.querySelector('#high-score');
 const scoreElement = document.querySelector('#score');
 const timeElement = document.querySelector('#time');
 
+setTimeout(() => {
+    const introScreen = document.getElementById('intro-screen');
+    if (introScreen) {
+        introScreen.style.display = 'none';
+        StartGameModal.style.display = 'flex';
+    }
+}, 3500);
+
 const blockheight = 30;
 const blockwidth = 30;
 
