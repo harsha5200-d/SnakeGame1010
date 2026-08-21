@@ -1,4 +1,4 @@
-# 🐍 beesusname
+# 🐍 beesusnake
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub Stars](https://img.shields.io/github/stars/harsha5200-d/SnakeGame1010?style=social)](https://github.com/harsha5200-d/SnakeGame1010)
